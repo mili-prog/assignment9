@@ -1,0 +1,24 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Getting Started with React",
+      "author": "John Doe",
+      "category": "Technology",
+      "content": "React is a popular JavaScript library used to build modern user interfaces. It uses reusable components and makes application development easier.",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee",
+      "video": "",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": "2",
+      "title": "The Beauty of Nature",
+      "author": "Jane Smith",
+      "category": "Lifestyle",
+      "content": "Nature gives us peace and happiness. Mountains, rivers, forests and beautiful landscapes make our world amazing.",
+      "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e",
+      "video": "",
+      "createdAt": "2026-12-02"
+    }
+  ]
+}
